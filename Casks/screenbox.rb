@@ -1,6 +1,6 @@
 cask "screenbox" do
-  version "1.6.0"
-  sha256 "97dd9c4be5d3d963d57b036724f2b8905267c16fcd6bbc6b81a01497c6aab9ee"
+  version "1.7.0"
+  sha256 "f830f4ce8684758ea81d7e534f5ac31e1b936d5b8028329a9e4f34a8206f6d26"
 
   url "https://github.com/Orva-Studio/screenbox/releases/download/v#{version}/ScreenBox-#{version}.zip",
       verified: "github.com/Orva-Studio/screenbox/"
@@ -13,6 +13,7 @@ cask "screenbox" do
     strategy :github_latest
   end
 
+  auto_updates true
   depends_on macos: :ventura
 
   app "ScreenBox.app"
