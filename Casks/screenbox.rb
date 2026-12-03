@@ -1,6 +1,6 @@
 cask "screenbox" do
-  version "1.7.0"
-  sha256 "f830f4ce8684758ea81d7e534f5ac31e1b936d5b8028329a9e4f34a8206f6d26"
+  version "1.8.0"
+  sha256 "6f31b07a5aefec153097e3b6dc56796cafa77915ff223e6c68ad2e01006cdd80"
 
   url "https://github.com/Orva-Studio/screenbox/releases/download/v#{version}/ScreenBox-#{version}.zip",
       verified: "github.com/Orva-Studio/screenbox/"
